@@ -1,0 +1,33 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --color-primary: #4775d1;
+  --color-primary-strong: #2f63c8;
+  --color-text: #111827;
+  --color-muted: #6b7280;
+  --color-border: #e5e7eb;
+  --color-soft-blue: #eef3ff;
+  --color-dark: #111a31;
+  --color-special-bg: #fff1c2;
+  --color-special-text: #805500;
+  --color-free-bg: #dcfce7;
+  --color-free-text: #15803d;
+  --color-footer-muted: #94a3b8;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background: #fff;
+  color: var(--color-text);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+}
+
+button,
+input:not([type="checkbox"]),
+select {
+  font-size: 16px;
+}
